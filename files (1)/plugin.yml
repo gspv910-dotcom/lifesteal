@@ -1,0 +1,21 @@
+name: LifeSteal
+version: 1.0.0
+main: dev.lifesteal.LifeStealPlugin
+api-version: 1.19
+author: LifeStealDev
+description: >
+  LifeSteal multiplayer plugin — gain hearts by killing players,
+  lose hearts when killed by players. PvP is disabled at 1 heart.
+  Max hearts are capped at 20.
+
+commands:
+  lifesteal:
+    description: LifeSteal admin command
+    usage: /lifesteal <give|set|add|remove|check|reload> [player] [value]
+    aliases: [ls]
+    permission: lifesteal.admin
+
+permissions:
+  lifesteal.admin:
+    description: Access to all /lifesteal admin commands
+    default: op

@@ -1,0 +1,7 @@
+# ==========================================
+#   LifeSteal Configuration
+# ==========================================
+
+# Hearts new players start with (1–20)
+# Max hearts are HARDCODED to 20 and cannot be changed here
+default-hearts: 10
